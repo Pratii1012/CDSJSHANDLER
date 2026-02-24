@@ -1,0 +1,14 @@
+COLUMN TABLE INC_T_IND (
+   
+    PDID BIGINT PRIMARY KEY GENERATED ALWAYS AS IDENTITY (START WITH 1 INCREMENT BY 1) COMMENT 'Auto identity PK - Unique Employee Id',
+    CustomerID INTEGER COMMENT 'Customer Id',
+    OrderID INTEGER COMMENT 'Order Id',
+    ISDEL INTEGER COMMENT 'Is Deleted Flag',
+    CRTDT DATE COMMENT 'Created Date',
+    CRTTM TIME COMMENT 'Created Time',
+    CRTBY NVARCHAR(100) COMMENT 'Created By',
+    CHGDT DATE COMMENT 'Changed/Updated Date',
+    CHGTM TIME COMMENT 'Changed/Updated Time',
+    CHGBY NVARCHAR(100) COMMENT 'Changed By'
+);
+ 

@@ -1,0 +1,7 @@
+[
+  "src/INC/MASTERTABLE/PROD_T_IND.hdbtable",
+  "src/INC/MASTERTABLE/PROD_T_SRL.hdbtable",
+  "src/INC/MASTERTABLE/PROD_T_USA.hdbtable",
+  "src/INC/VIEWS/PROD_RANK.hdbcalculationview",
+  "src/INC/VIEWS/PROD_UNIONT.hdbcalculationview"
+]

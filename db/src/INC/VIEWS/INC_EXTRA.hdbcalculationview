@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Calculation:scenario xmlns:Calculation="http://www.sap.com/ndb/BiModelCalculation.ecore" id="INC_EXTRA" applyPrivilegeType="NONE" dataCategory="DIMENSION" dimensionType="STANDARD" schemaVersion="3.0" hierarchyGeneration="SQL" outputViewType="Projection" application="BAS" cacheInvalidationPeriod="NONE" enforceSqlExecution="true" mdsCubeConversionExecution="AT_LOADING_TIME">
+<descriptions defaultDescription="INC_EXTRA"/>
+<localVariables>
+  <variable id="IP_1" parameter="true">
+    <descriptions defaultDescription=""/>
+    <variableProperties datatype="INTEGER" mandatory="true">
+      <valueDomain type="empty"/>
+      <selection multiLine="false" type="SingleValue"/>
+    </variableProperties>
+  </variable>
+</localVariables>
+<variableMappings/>
+<dataSources>
+  <DataSource id="INC_T_IND">
+    <resourceUri>INC_T_IND</resourceUri>
+  </DataSource>
+</dataSources>
+<snapshotProcedures/>
+<calculationViews/>
+<logicalModel id="INC_T_IND">
+  <attributes>
+    <attribute id="PDID" order="1" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Auto identity PK - Unique Employee Id"/>
+      <keyMapping columnObjectName="INC_T_IND" columnName="PDID"/>
+    </attribute>
+    <attribute id="CUSTOMERID" order="2" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Customer Id"/>
+      <keyMapping columnObjectName="INC_T_IND" columnName="CUSTOMERID"/>
+    </attribute>
+    <attribute id="ORDERID" order="3" displayAttribute="false" attributeHierarchyActive="false">
+      <descriptions defaultDescription="Order Id"/>
+      <keyMapping columnObjectName="INC_T_IND" columnName="ORDERID"/>
+    </attribute>
+  </attributes>
+  <calculatedAttributes/>
+  <baseMeasures/>
+  <calculatedMeasures/>
+  <restrictedMeasures/>
+</logicalModel>
+<layout>
+  <shapes>
+    <shape expanded="true" modelObjectName="Output" modelObjectNameSpace="MeasureGroup">
+      <upperLeftCorner x="40" y="85"/>
+    </shape>
+  </shapes>
+</layout>
+</Calculation:scenario>
